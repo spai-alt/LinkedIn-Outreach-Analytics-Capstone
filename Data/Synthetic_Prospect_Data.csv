@@ -1,0 +1,63 @@
+prospect_id,role,company_stage,connected,messaged,replied,meeting_booked,deal_status,message
+P001,Growth Manager,Revenue generating,1,1,1,1,Open,Thanks for the update
+P002,Growth Manager,Revenue generating,0,0,0,0,Not applicable,
+P003,Growth Manager,Revenue generating,1,1,1,0,Not applicable,Interested in a demo
+P004,Analyst,Early,0,0,0,0,Not applicable,
+P005,Director,Revenue generating,1,1,0,0,Not applicable,
+P006,,Early,1,1,1,0,Not applicable,Please share details
+P007,Founder,Early,1,0,0,0,Not applicable,
+P008,Growth Manager,Established,0,0,0,0,Not applicable,
+P009,Founder,Revenue generating,1,1,0,0,Not applicable,
+P010,Founder,Early,1,1,0,0,Not applicable,
+P011,Growth Manager,Established,0,0,0,0,Not applicable,
+P012,Founder,Revenue generating,1,1,1,1,Won,Thanks for the update
+P013,Director,Established,1,1,1,0,Not applicable,Please share details
+P014,Director,Revenue generating,1,0,0,0,Not applicable,
+P015,Founder,Established,1,1,1,0,Not applicable,Please share details
+P016,Founder,Early,1,0,0,0,Not applicable,
+P017,Analyst,Early,1,1,0,0,Not applicable,
+P018,Founder,,1,1,0,0,Not applicable,
+P019,Analyst,Established,1,0,0,0,Not applicable,
+P020,Analyst,Early,1,0,0,0,Not applicable,
+P021,Growth Manager,Early,0,0,0,0,Not applicable,
+P022,Analyst,Revenue generating,1,1,1,1,Lost,Please share details
+P023,Growth Manager,Revenue generating,0,0,0,0,Not applicable,
+P024,Founder,Revenue generating,0,0,0,0,Not applicable,
+P025,Founder,Revenue generating,1,1,1,1,Open,Interested in a demo
+P026,Director,Early,1,1,0,0,Not applicable,
+P027,Growth Manager,Revenue generating,1,1,0,0,Not applicable,
+P028,Founder,Early,1,1,0,0,Not applicable,
+P029,Growth Manager,Early,1,0,0,0,Not applicable,
+P030,Growth Manager,Revenue generating,0,0,0,0,Not applicable,
+P031,Director,Revenue generating,0,0,0,0,Not applicable,
+P032,Analyst,Early,1,1,1,0,Not applicable,Thanks for the update
+P033,Director,Revenue generating,0,0,0,0,Not applicable,
+P034,Founder,Established,1,0,0,0,Not applicable,
+P035,Analyst,Early,0,0,0,0,Not applicable,
+P036,Director,Early,1,1,1,0,Not applicable,Interested in a demo
+P037,Growth Manager,Early,0,0,0,0,Not applicable,
+P038,Founder,Revenue generating,1,1,1,0,Not applicable,Please share details
+P039,Analyst,Early,1,1,0,0,Not applicable,
+P040,Analyst,Early,0,0,0,0,Not applicable,
+P041,Growth Manager,Revenue generating,1,1,1,0,Not applicable,Thanks for the update
+P042,Growth Manager,Early,0,0,0,0,Not applicable,
+P043,Director,Early,1,1,0,0,Not applicable,
+P044,Growth Manager,Established,1,1,1,1,Won,Thanks for the update
+P045,Director,Early,1,1,1,1,Won,Please share details
+P046,Growth Manager,Established,1,1,1,1,Lost,Please share details
+P047,Analyst,Established,0,0,0,0,Not applicable,
+P048,Analyst,Early,1,0,0,0,Not applicable,
+P049,Growth Manager,Revenue generating,1,1,1,0,Not applicable,Please share details
+P050,Director,Early,1,1,1,0,Not applicable,Thanks for the update
+P051,Director,Established,1,1,0,0,Not applicable,
+P052,Director,Revenue generating,1,0,0,0,Not applicable,
+P053,Founder,Established,1,1,1,0,Not applicable,Interested in a demo
+P054,Founder,Established,1,1,1,1,Open,Please share details
+P055,Growth Manager,Early,0,0,0,0,Not applicable,
+P056,Growth Manager,Early,1,0,0,0,Not applicable,
+P057,Director,Established,1,1,1,1,Won,Please share details
+P058,Founder,Revenue generating,1,0,0,0,Not applicable,
+P059,Growth Manager,Revenue generating,0,0,0,0,Not applicable,
+P060,Founder,Revenue generating,0,0,0,0,Not applicable,
+P003,Growth Manager,Revenue generating,1,1,1,0,Not applicable,Interested in a demo
+P010,Founder,Early,1,1,0,0,Not applicable,
